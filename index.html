@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Prabir Kumar Pattanayak’s AI engineering portfolio. Explore Python projects in document question answering, fraud detection, and structured LLM outputs.">
+<meta name="theme-color" content="#101113">
+<meta property="og:title" content="Prabir Kumar Pattanayak | AI Engineering">
+<meta property="og:description" content="Selected work in retrieval, applied machine learning, and Python.">
+<title>Prabir Kumar Pattanayak | AI Engineering</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell bar">
+<a href="#" class="brand"><span>PK</span> Prabir Pattanayak</a>
+<nav aria-label="Main navigation"><a href="#work">Work</a><a href="#about">About</a><a class="nav-contact" href="#contact">Contact ↗</a></nav>
+</header>
+<main id="main" class="shell">
+<section class="hero" aria-labelledby="title">
+<div class="intro">
+<p class="eyebrow"><i></i> OPEN TO AI ENGINEERING ROLES</p>
+<h1 id="title">Prabir Kumar<br><em>Pattanayak.</em></h1>
+<p class="role">AI Engineering <span>/</span> Python <span>/</span> Applied ML</p>
+<p class="lead">I build Python applications that retrieve evidence from documents, generate structured outputs, and learn from data.</p>
+<div class="actions"><a class="button primary" href="#work">Explore my work ↓</a><a class="button secondary" href="https://github.com/Prabirprojects">GitHub ↗</a></div>
+</div>
+<figure class="hero-art">
+<canvas id="network" aria-hidden="true"></canvas>
+<figcaption><span>DOCUMENT QUESTION ANSWERING</span><strong>From question to context.</strong><small>PDF ingestion → embeddings → retrieval → answer</small></figcaption>
+</figure>
+</section>
+<div class="facts"><div><small>BASED IN</small><strong>Gurugram, India</strong></div><div><small>EDUCATION</small><strong>MCA · 2026</strong></div><div><small>FOCUS</small><strong>RAG &amp; model evaluation</strong></div></div>
+<section class="section" id="work">
+<div class="section-head"><div><p class="eyebrow">PORTFOLIO</p><h2>Selected work</h2></div><a class="text-link" href="https://github.com/Prabirprojects?tab=repositories">Browse repositories ↗</a></div>
+<div class="project-controls" hidden>
+<div class="filters" role="group" aria-label="Filter projects">
+<button type="button" data-filter="all" aria-pressed="true">All projects</button>
+<button type="button" data-filter="llm" aria-pressed="false">LLM &amp; RAG</button>
+<button type="button" data-filter="ml" aria-pressed="false">Machine learning</button>
+</div>
+<span class="project-count" role="status"></span>
+</div>
+<div class="projects">
+<article class="card feature" data-category="llm">
+<div class="card-copy"><p class="eyebrow project-label"><span class="project-icon document-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M13 3v6h6l-6-6Zm-5 10h4m-4 4h3"/><circle cx="17" cy="15" r="2.5"/><path d="m19 17 2 2"/></svg></span> RETRIEVAL-AUGMENTED GENERATION</p><h3>PDF Question<br>Answering System</h3><p>Ask a question about an uploaded PDF and inspect the retrieved passages used to answer it.</p><ul class="tags"><li>LangChain</li><li>FAISS</li><li>Hugging Face</li><li>Streamlit</li></ul>
+<details><summary>How it works</summary><p>PyPDFLoader extracts text. The app splits it into 500-character chunks with 80 characters of overlap and embeds them with all-MiniLM-L6-v2. FAISS retrieves the top three passages for the OpenRouter model. Streamlit displays the passages alongside the answer.</p></details></div>
+<div class="example"><p class="eyebrow">ILLUSTRATIVE RETRIEVAL</p><div class="query"><small>QUESTION</small><strong id="question">How is the model evaluated?</strong></div><div class="passage" aria-live="polite"><small>RETRIEVED PASSAGE</small><p id="passage">“For imbalanced data, report precision, recall, and F1 alongside the confusion matrix.”</p></div><div class="toggle" aria-label="Sample questions"><button aria-pressed="true" data-sample="0">Evaluation</button><button aria-pressed="false" data-sample="1">Chunking</button></div></div>
+</article>
+<article class="card" data-category="ml"><div class="project-visual fraud"><div><strong>284,807</strong><small>TRANSACTIONS IN DATASET</small></div><div><strong>0.823</strong><small>BEST CV F1</small></div></div><div class="card-copy"><p class="eyebrow project-label"><span class="project-icon shield-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-3.5 7-10V5l-7-3-7 3v7c0 6.5 7 10 7 10Z"/><path d="m7 12 3-2 2 4 2-3h3"/></svg></span> MACHINE LEARNING</p><h3>Financial Fraud Detection</h3><p>Compared Logistic Regression and Random Forest on heavily imbalanced credit-card data using precision, recall, F1, and PR-AUC.</p><ul class="tags"><li>scikit-learn</li><li>Pandas</li><li>Streamlit</li></ul><details><summary>Evaluation approach</summary><p>I tuned the Random Forest with GridSearchCV and compared decision thresholds to see how each one changed the balance between missed fraud and false alerts.</p></details><a class="text-link" href="https://github.com/Prabirprojects/Financial-Fraud-Detection">View repository ↗</a></div></article>
+<article class="card" data-category="llm"><div class="project-visual restaurant"><pre aria-label="Example structured JSON"><b>{</b>
+  <span>"concept"</span>: "Coastal Kitchen",
+  <span>"menu"</span>: ["Citrus rice bowl"],
+  <span>"marketing"</span>: ["Seasonal pop-up"]
+<b>}</b></pre></div><div class="card-copy"><p class="eyebrow project-label"><span class="project-icon restaurant-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v5a3 3 0 0 0 6 0V3M7 3v19M20 3c-3 2-5 5-5 9h5m0-9v19"/></svg></span> LLM APPLICATION</p><h3>AI Restaurant Idea Generator</h3><p>Turns a restaurant brief into a concept, menu ideas, and marketing suggestions. Pydantic validates the structured response before JSON export.</p><ul class="tags"><li>LangChain</li><li>OpenRouter</li><li>Pydantic</li></ul><details><summary>Implementation</summary><p>I used LangChain prompt templates to define the response shape, OpenRouter to generate it, and Streamlit to present the result and export it as JSON.</p></details><a class="text-link" href="https://github.com/Prabirprojects/AI-Restaurant-Idea-Generator">View repository ↗</a></div></article>
+<article class="card" data-category="ml">
+<div class="project-visual clinical">
+<ol class="model-flow" aria-label="Model workflow"><li>Scale<br>features</li><li>Train<br>ANN</li><li>Evaluate<br>test set</li></ol>
+</div>
+<div class="card-copy">
+<p class="eyebrow project-label"><span class="project-icon heart-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/><path d="M5 12h4l2-4 2 7 2-3h4"/></svg></span> NEURAL NETWORKS</p>
+<h3>Heart Disease Prediction</h3>
+<p>Trained an artificial neural network to classify the presence or absence of heart disease from clinical dataset features.</p>
+<ul class="tags"><li>Python</li><li>scikit-learn</li><li>Pandas</li><li>NumPy</li></ul>
+<details><summary>Training and evaluation</summary><p>I preprocessed the data, scaled the features, and used a train–test split to evaluate the ANN on held-out data. The résumé reports approximately 85–90% test accuracy for this learning project.</p></details>
+</div>
+</article>
+</div>
+</section>
+<section class="section about" id="about"><div><p class="eyebrow">ABOUT</p><h2>Engineering<br>with evaluation in mind.</h2><p>I completed my MCA at Sambalpur University in 2026 and trained with QSpiders in Python, SQL, and software testing. I bring that testing mindset to AI projects by checking retrieved passages, validating output schemas, and measuring model errors.</p></div><dl class="stack"><div><dt>LLM applications</dt><dd>LangChain · LangGraph · RAG · FAISS · OpenRouter</dd></div><div><dt>Machine learning</dt><dd>scikit-learn · Pandas · NumPy · Model evaluation</dd></div><div><dt>Application development</dt><dd>Python · SQL · Streamlit · Pydantic · Git</dd></div><div><dt>Testing</dt><dd>Manual testing · Postman fundamentals · Python and Selenium fundamentals</dd></div></dl></section>
+<section class="section contact" id="contact"><p class="eyebrow"><i></i> AVAILABLE FOR EARLY-CAREER ROLES</p><h2>Let’s connect.</h2><p>Open to AI engineering, applied ML, and Python opportunities in Delhi NCR and remotely.</p><div class="actions"><a class="button primary" href="mailto:prabirkupattanayak@gmail.com">Email me ↗</a><a class="button secondary" href="https://www.linkedin.com/in/prabir-kumar-pattanayak-415909233/">LinkedIn ↗</a><a class="button secondary" href="https://github.com/Prabirprojects">GitHub ↗</a></div></section>
+</main>
+<footer class="shell footer"><span>Prabir Kumar Pattanayak</span><a href="#">Back to top ↑</a></footer>
+</body>
+</html>
