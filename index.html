@@ -60,6 +60,21 @@
 <div class="passage"><small>REVIEW MATCHES</small><p>Compare listings in the dashboard and open the original posting to apply.</p></div>
 </div>
 </article>
+<article class="card feature" id="netflix-recommender" data-category="ml">
+<div class="card-copy">
+<p class="eyebrow project-label">MACHINE LEARNING INTERNSHIP</p>
+<h3>Netflix Content Recommendation System</h3>
+<p>Task 1 for Auspify Technologies. Choose a title and find similar movies or TV shows using genre, content type, rating, and other catalog metadata.</p>
+<ul class="tags"><li>Python</li><li>scikit-learn</li><li>TF-IDF</li><li>Cosine similarity</li></ul>
+<details><summary>How it was evaluated</summary><p>I compared the top 10 results with a random baseline. A second run removed genre from the model to check whether the remaining metadata still found titles that shared genres.</p></details>
+<a class="text-link" href="https://github.com/Prabirprojects/Netflix-Content-Recommendation-System">View repository ↗</a>
+</div>
+<div class="example">
+<p class="eyebrow">SAMPLE RECOMMENDATION</p>
+<div class="query"><small>SELECTED TITLE</small><strong>Ganglands</strong></div>
+<div class="passage"><small>TOP MATCHES</small><p>Lupin, Crime Time, and Fatal Destiny</p></div>
+</div>
+</article>
 <article class="card feature" data-category="llm">
 <div class="card-copy"><p class="eyebrow project-label"><span class="project-icon document-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-7M13 3v6h6l-6-6Zm-5 10h4m-4 4h3"/><circle cx="17" cy="15" r="2.5"/><path d="m19 17 2 2"/></svg></span> RETRIEVAL-AUGMENTED GENERATION</p><h3>PDF Question<br>Answering System</h3><p>Ask a question about an uploaded PDF and inspect the retrieved passages used to answer it.</p><ul class="tags"><li>LangChain</li><li>FAISS</li><li>Hugging Face</li><li>Streamlit</li></ul>
 <details><summary>How it works</summary><p>PyPDFLoader extracts text. The app splits it into 500-character chunks with 80 characters of overlap and embeds them with all-MiniLM-L6-v2. FAISS retrieves the top three passages for the OpenRouter model. Streamlit displays the passages alongside the answer.</p></details></div>
