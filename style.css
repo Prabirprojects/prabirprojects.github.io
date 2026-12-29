@@ -71,3 +71,107 @@
 @media (prefers-reduced-motion: reduce) {
   .projects .card { transition: none; }
 }
+
+/* A distinct project palette, derived from the work itself. */
+.projects .card {
+  background: linear-gradient(135deg, var(--card-start), var(--card-end) 80%);
+  border-color: var(--card-border);
+  color: var(--card-ink);
+  --ink: var(--card-ink);
+  --sub: var(--card-muted);
+  --accent: var(--card-accent);
+  --line: var(--card-border);
+  position: relative;
+}
+.projects .card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto;
+  height: 3px;
+  background: var(--card-accent);
+  pointer-events: none;
+}
+.projects .card:hover, .projects .card:focus-within { border-color: var(--card-accent); }
+.projects .card .project-label, .projects .card .text-link,
+.projects .card .example small, .projects .card .project-visual small { color: var(--card-accent); }
+.projects .card .tags li {
+  background: var(--card-chip);
+  border-color: var(--card-border);
+  color: var(--card-muted);
+}
+.projects .card .example {
+  background: var(--card-example);
+  border-color: var(--card-border);
+}
+.projects .card .query, .projects .card .passage { background: var(--card-chip); }
+.projects .card .query strong, .projects .card .passage p { color: var(--card-ink); }
+.projects .card .toggle button {
+  background: transparent;
+  border-color: var(--card-border);
+  color: var(--card-ink);
+}
+.projects .card .toggle button[aria-pressed=true] {
+  background: var(--card-accent);
+  border-color: var(--card-accent);
+  color: var(--card-button);
+}
+.projects .card .project-icon { background: var(--card-chip); color: var(--card-accent); }
+.projects .card .project-visual {
+  background: radial-gradient(ellipse at top right, var(--card-visual), var(--card-example) 86%);
+  border-color: var(--card-border);
+}
+.projects .card .project-visual strong, .projects .card pre span,
+.projects .card .model-flow li + li::before { color: var(--card-accent); }
+.projects .card pre, .projects .card .model-flow li { color: var(--card-ink); }
+
+/* Futuristic AI: midnight violet and electric lavender. */
+#jarvis-assistant {
+  --card-start:#292449; --card-end:#151625; --card-ink:#f5f2ff; --card-muted:#d0c9ef;
+  --card-accent:#c4b5fd; --card-border:#5a507e; --card-example:#17182b; --card-chip:#302b4b;
+  --card-visual:#49366d; --card-button:#18152d;
+}
+/* Home and care: calm, light sage with rich teal. */
+#homecare-voice-ai {
+  color-scheme:light;
+  --card-start:#f0f8ef; --card-end:#dceee4; --card-ink:#18372e; --card-muted:#36594c;
+  --card-accent:#14604a; --card-border:#9bbfae; --card-example:#eff8f2; --card-chip:#d6e9df;
+  --card-visual:#bfded0; --card-button:#ffffff;
+}
+/* Career and productivity: deep ocean blue and cyan. */
+#jobpilot-ai {
+  --card-start:#183b50; --card-end:#13242f; --card-ink:#eef8fb; --card-muted:#bdd5df;
+  --card-accent:#7cdef1; --card-border:#42677a; --card-example:#102835; --card-chip:#214454;
+  --card-visual:#24576e; --card-button:#102835;
+}
+/* Streaming: cinematic black and Netflix-inspired red. */
+#netflix-recommender {
+  --card-start:#472027; --card-end:#20171b; --card-ink:#fff2f3; --card-muted:#e4c5c8;
+  --card-accent:#ff969e; --card-border:#84515b; --card-example:#2b181e; --card-chip:#45252b;
+  --card-visual:#742b3a; --card-button:#31151c;
+}
+/* Documents and evidence: parchment, ink, and deep blue. */
+.projects .card:has(.document-icon) {
+  color-scheme:light;
+  --card-start:#f7f1df; --card-end:#e9e0c7; --card-ink:#26384d; --card-muted:#405267;
+  --card-accent:#245486; --card-border:#b9b69e; --card-example:#fffaf0; --card-chip:#e4e7df;
+  --card-visual:#ddd6b5; --card-button:#ffffff;
+}
+/* Finance and risk: charcoal brown and gold. */
+.projects .card:has(.fraud) {
+  --card-start:#3d3422; --card-end:#211e18; --card-ink:#fff5dc; --card-muted:#e1d1ab;
+  --card-accent:#ffd075; --card-border:#766441; --card-example:#272217; --card-chip:#3c3323;
+  --card-visual:#6a5129; --card-button:#30230f;
+}
+/* Food and ideas: warm terracotta and cream. */
+.projects .card:has(.restaurant) {
+  --card-start:#663d2d; --card-end:#37251f; --card-ink:#fff2df; --card-muted:#f0d2ba;
+  --card-accent:#ffb98d; --card-border:#a66f52; --card-example:#3c2923; --card-chip:#5d3b2e;
+  --card-visual:#70432f; --card-button:#3b241a;
+}
+/* Healthcare: soft blush with clinical berry accents. */
+.projects .card:has(.clinical) {
+  color-scheme:light;
+  --card-start:#f9e8ee; --card-end:#edd4e1; --card-ink:#48273e; --card-muted:#67465b;
+  --card-accent:#8c2858; --card-border:#c29bb1; --card-example:#fff3f6; --card-chip:#efd8e4;
+  --card-visual:#e5b9cd; --card-button:#ffffff;
+}
