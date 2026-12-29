@@ -45,6 +45,36 @@
 <span class="project-count" role="status"></span>
 </div>
 <div class="projects">
+<article class="card feature" id="jarvis-assistant" data-category="llm">
+<div class="card-copy">
+<p class="eyebrow project-label">MULTIMODAL AI ASSISTANT</p>
+<h3>Jarvis — Desktop AI Assistant</h3>
+<p>A lightweight Windows assistant that combines real-time conversation, screen understanding, and desktop tools. Wake it with a voice command, double clap, or keyboard shortcut.</p>
+<ul class="tags"><li>Python</li><li>Gemini Live API</li><li>Windows UI Automation</li><li>Tkinter</li></ul>
+<details><summary>How it works</summary><p>Microphone audio and screen frames provide multimodal context to Gemini Live. Desktop tools handle supported application and window actions, while a small floating interface shows listening and speaking states. Cloud inference requires a configured API connection.</p></details>
+<a class="text-link" href="https://github.com/Prabirprojects/my-assistant">View repository ↗</a>
+</div>
+<div class="example">
+<p class="eyebrow">ILLUSTRATIVE WORKFLOW</p>
+<div class="query"><small>WAKE &amp; REQUEST</small><strong>Hey Jarvis, open my browser.</strong></div>
+<div class="passage"><small>VOICE + SCREEN + TOOLS</small><p>Interpret the request, use the appropriate desktop tool, and respond in real time.</p></div>
+</div>
+</article>
+<article class="card feature" id="homecare-voice-ai" data-category="llm">
+<div class="card-copy">
+<p class="eyebrow project-label">AGENTIC AI · SERVICE OPERATIONS</p>
+<h3>HomeCare Voice AI Agent</h3>
+<p>A voice-enabled repair-visit confirmation and scheduling prototype. It handles simulated customer responses, routes confirmation, cancellation or rescheduling, and helps avoid wasted technician visits.</p>
+<ul class="tags"><li>Python</li><li>LangGraph</li><li>LangChain / RAG</li><li>PostgreSQL</li><li>MongoDB</li></ul>
+<details><summary>How it works</summary><p>A LangGraph workflow processes customer responses, uses a retrieval-based FAQ, and updates visit status. The interactive control center demonstrates bilingual input, DTMF simulation, scheduling constraints and eight test scenarios. Live databases and telephony are optional integrations; local fallbacks support the demo.</p></details>
+<a class="text-link" href="https://github.com/Prabirprojects/voice-ai-repair-agent">View repository ↗</a>
+</div>
+<div class="example">
+<p class="eyebrow">ILLUSTRATIVE VISIT CONFIRMATION</p>
+<div class="query"><small>CUSTOMER RESPONSE</small><strong>“Please reschedule tomorrow’s repair.”</strong></div>
+<div class="passage"><small>WORKFLOW DECISION</small><p>Route the request to rescheduling and update the visit record with an available slot.</p></div>
+</div>
+</article>
 <article class="card feature" id="jobpilot-ai" data-category="web">
 <div class="card-copy">
 <p class="eyebrow project-label">WEB APPLICATION</p>
